@@ -4,7 +4,7 @@
 #### What Am I Up To?
 - 🎣 Gone fishing - Currently on a career break.
 - 🔎 Looking for new software engineering roles for H1 2027.
-- 🧮 I'm in a SWE Fellowship program. Working with FAANG+ mentors, mock interviewers, & consistently solving Data Structure & Algorithm problems.
+- 🧮 I'm in a SWE Fellowship program. Working with FAANG+ mentors & consistently solving Data Structure & Algorithm problems.
 - 👩🏾‍💻 I'm interested in Frontend or Fullstack web (or web + mobile) roles at product-forward companies. 
 - 🎶 Spending my free time: reading, sewing, playing guitar & bass, DJing, going to pilates, and making music.
 - 👾 Learning 3D for the web with [Three.js Journey](https://threejs-journey.com/) and game development with [Tom Looman's UE5/C++](https://tomlooman.com/courses/unrealengine-cpp/) course. 
